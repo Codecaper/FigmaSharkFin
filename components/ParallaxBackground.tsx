@@ -1,0 +1,1 @@
+// This component has been removed - parallax background functionality disabled
